@@ -31,13 +31,13 @@ h1{margin:22px auto 6px;font-size:clamp(28px,6.6vw,44px);line-height:1.3;font-we
 .door strong{font-size:clamp(21px,5vw,28px);line-height:1.35;font-weight:800}.door span{font-size:17px;font-weight:500}
 .center{text-align:center;padding-bottom:26px}
 /* داخل المدرسة */
-.top{background:var(--n);color:#fff;padding-top:14px}.top.h{background:var(--t)}.top .r1{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.top{background:linear-gradient(90deg,#3078a6,#15445a);color:#fff;padding-top:14px}.top.h{background:var(--t)}.top .r1{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .top strong{font-size:22px;font-weight:800;line-height:1.35}.top .home{border:1px solid #ffffff80;border-radius:10px;padding:7px 14px;font-weight:700;white-space:nowrap}
 .now{margin:2px 0 12px;font-size:16px}
 nav{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}nav a{color:#fff;min-height:52px;border-radius:12px 12px 0 0;font-weight:700;padding:4px;display:grid;place-items:center;text-align:center;line-height:1.25;font-size:16px}
 nav a[aria-current]{background:var(--bg);color:var(--n)}
 #view{padding-block:20px 40px}
-.b{display:inline-block;border:1px solid #9fb3bc;background:#fff;border-radius:12px;min-height:46px;padding:8px 18px;font-weight:700;color:var(--n)}.b.p{background:var(--n);border-color:var(--n);color:#fff}.b:disabled{opacity:.45;cursor:default}
+.b{display:inline-block;border:1px solid #9fb3bc;background:#fff;border-radius:12px;min-height:46px;padding:8px 18px;font-weight:700;color:var(--n)}.b.p{background:#3078a6;border-color:#3078a6;color:#fff}.b:disabled{opacity:.45;cursor:default}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 input,select{border:1px solid #9fb3bc;border-radius:10px;min-height:48px;padding:4px 12px;background:#fff;font-size:17px}
 .box{background:#fff;border-radius:16px;padding:18px;margin-bottom:16px}.box h3:first-child{margin-top:0}.box ol{margin:0;padding-inline-start:24px}.box li{margin:4px 0}
@@ -73,25 +73,32 @@ footer{text-align:center;padding:16px;background:var(--n);color:#fff;font-weight
 #guide{padding-block:20px 40px}
 @media(max-width:640px){.id img{height:58px}.id p{font-size:13px}.doors{grid-template-columns:1fr}.door{min-height:118px;padding:20px}.f,.end{grid-template-columns:1fr}
 nav a{font-size:14.5px}.tot b{font-size:24px}.tot span{font-size:13.5px}.tot{padding:10px 4px}.st{grid-template-columns:38px 1fr;row-gap:8px}.st .seg:last-child{grid-column:2}.paper{padding:14px 10px}.dh img{height:46px}.dh img.m{height:36px}.dh p{font-size:11.5px}.nums{grid-template-columns:repeat(3,1fr)}.kv{grid-template-columns:1fr}#view th,#view td{font-size:12.5px;padding:7px 2px}#view th{font-weight:500}#view td:first-child,#view th:first-child{padding-inline-start:4px}.sg{font-size:15px}.it .seg{flex:1 1 100%}}
-.dua{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:10px 12px;margin-top:1.6vh}.dua img{width:clamp(62px,10vh,96px);height:auto;flex:none}.dua p{margin:0;font-size:clamp(15px,2.2vh,20px);line-height:1.5;font-weight:500;color:#0b4a3f}.dua b{display:block;font-weight:800}
+.dua{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:10px 12px;margin-top:1.6vh}.dua img{width:clamp(62px,9.5vh,100px);height:auto;flex:none}.dua p{margin:0;font-size:clamp(15px,2.2vh,20px);line-height:1.5;font-weight:500;color:#0b4a3f}.dua b{display:block;font-weight:800;color:#1b5e47}
+/* هوية الوزارة والزجاج */
+.sch{display:inline-block;margin:.9vh 0;padding:5px 22px;border-radius:12px;background:linear-gradient(90deg,#07a869,#3078a6);background:linear-gradient(90deg,#3078a6,#07a869);color:#fff;font-weight:800;font-size:clamp(19px,min(5.2vw,3.4vh),27px);line-height:1.5}
+body.hm{background:radial-gradient(60vmax 50vmax at 100% 100%,#07a86959,transparent 70%),radial-gradient(60vmax 50vmax at 0 78%,#3d7eb966,transparent 70%),radial-gradient(45vmax 35vmax at 100% 45%,#69cee359,transparent 70%),#f4fafb}
+body.hm .cover{background:none}body.hm .when{font-weight:700;color:#15445a}body.hm .when+.lead{margin-top:0}body.hm .dua,body.hm .door,body.hm .center .b{background:linear-gradient(135deg,#ffffffc7,#ffffff80);border:1px solid #fff;box-shadow:0 8px 24px #15445a24,inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3)}
+body.hm .door{color:#15445a;border-inline-start:7px solid #3078a6}body.hm .door.h{border-inline-start-color:#07a869}body.hm .door:active{transform:scale(.985)}
 /* الواجهة بحجم الشاشة دون نزول */
 body.hm{min-height:100vh;min-height:100dvh}body.hm #app{flex:1;display:flex}body.hm #home{flex:1;display:flex;flex-direction:column}
 body.hm .cover{flex:1 1 auto;display:grid;place-items:center;padding:1.5vh 0}body.hm .cover img{height:clamp(62px,13.5vh,150px);width:auto}
 body.hm h1{margin:1.6vh auto .4vh;font-size:clamp(23px,min(6.8vw,4.6vh),44px)}body.hm .lead{margin-top:.8vh;font-size:17px}
 body.hm .doors{gap:10px;padding-block:1.8vh 1.2vh}body.hm .door{min-height:0;padding:1.5vh 18px;gap:0}body.hm .center{margin:0;padding-bottom:1.6vh}body.hm .center .b{min-height:42px;padding:6px 18px}
 body.hm footer{padding:1.1vh 16px;font-size:16px}
-@media(min-width:700px) and (min-height:760px){body.hm .cover img{height:18vh;max-height:200px}body.hm .door{padding:3vh 24px;gap:1vh}body.hm .term{font-size:26px}body.hm .lead{font-size:21px}}
-@media(max-width:640px) and (max-height:860px){body.hm .door span{display:none}body.hm .dua{padding:8px 12px;margin-top:10px}body.hm .dua p{line-height:1.4}body.hm .cover{padding:6px 0}body.hm .cover img{height:12vh}}
-@media(max-height:600px){.dua p{line-height:1.3!important}body.hm h1{line-height:1.2}body.hm .door span{display:none}body.hm .door strong{font-size:19px}body.hm .door{padding:7px 18px}body.hm .doors{gap:8px;padding-block:8px}body.hm .cover{padding:4px 0}.dua{margin-top:8px;padding:6px 10px;gap:10px}.dua img{width:54px}.dua p{font-size:14px;line-height:1.35}body.hm .cover img{height:9.5vh;min-height:46px}body.hm h1{font-size:22px;margin-top:6px}body.hm .term{font-size:16px}body.hm .lead{font-size:15px;margin-top:0}body.hm .center{padding-bottom:6px}body.hm .center .b{min-height:38px;padding:3px 16px}body.hm footer{padding:5px 16px}body.hm .id .w{padding-block:4px}body.hm .id img{height:48px}body.hm .id p{font-size:12px;line-height:1.45}}
+@media(min-width:700px) and (min-height:760px){body.hm .cover img{height:13.5vh;max-height:160px}body.hm .door{padding:3vh 24px;gap:1vh}body.hm .term{font-size:26px}body.hm .lead{font-size:21px}}
+@media(max-width:640px){body.hm h1{font-size:5.2vw!important;white-space:nowrap}.sch{font-size:4.8vw!important;white-space:nowrap;padding-inline:14px}}
+@media(max-width:640px) and (max-height:860px){body.hm .cover .lead{margin-top:0}body.hm .term{font-size:17px}body.hm h1{margin-top:1vh;line-height:1.25}body.hm .doors{padding-block:10px 8px}body.hm .door span{display:none}body.hm .dua{padding:8px 12px;margin-top:10px}body.hm .dua p{line-height:1.4;font-size:15px}body.hm .cover{padding:6px 0}body.hm .cover img{height:10.5vh}body.hm .lead,body.hm .term{line-height:1.45}body.hm footer{padding:5px 16px}body.hm .center{padding-bottom:7px}}
+@media(min-width:641px) and (max-height:860px){body.hm .cover{padding:4px 0}body.hm .cover img{height:11vh}body.hm h1{margin-top:6px}body.hm .lead,body.hm .term{font-size:17px;margin-top:0;line-height:1.45}.sch{margin:4px 0;padding:2px 20px;font-size:21px}body.hm .dua{margin-top:6px;padding:6px 14px}body.hm .dua img{width:58px}body.hm .dua p{font-size:16px}body.hm .door{padding:8px 18px}body.hm .door span{display:none}body.hm .doors{padding-block:10px 8px}body.hm .center{padding-bottom:8px}body.hm .center .b{min-height:38px;padding:4px 16px}body.hm footer{padding:5px}}
+@media(max-height:600px){body.hm .lead,body.hm .term{line-height:1.4}.sch{margin:3px 0;padding:2px 14px;}.dua p{line-height:1.3!important}body.hm h1{line-height:1.2}body.hm .door span{display:none}body.hm .door strong{font-size:19px}body.hm .door{padding:7px 18px}body.hm .doors{gap:8px;padding-block:8px}body.hm .cover{padding:4px 0}.dua{margin-top:8px;padding:6px 10px;gap:10px}.dua img{width:54px}.dua p{font-size:14px;line-height:1.35}body.hm .cover img{height:8.5vh;min-height:42px}body.hm h1{font-size:20px;margin-top:4px}body.hm .term{font-size:16px}body.hm .lead{font-size:15px;margin-top:0}body.hm .center{padding-bottom:6px}body.hm .center .b{min-height:38px;padding:3px 16px}body.hm footer{padding:5px 16px}body.hm .id .w{padding-block:4px}body.hm .id img{height:48px}body.hm .id p{font-size:12px;line-height:1.45}}
 @media print{body{background:#fff;font-size:15px}.id,.top,.nop,#net,footer,.stick{display:none!important}.w,#view,#guide{max-width:none;padding:0}.paper{padding:0;border-radius:0}th,.tot,tfoot td{-webkit-print-color-adjust:exact;print-color-adjust:exact}.dh img{height:62px}.dh img.m{height:52px}.dh p{font-size:14px}.kv{grid-template-columns:1fr 1fr}.nums{grid-template-columns:repeat(5,1fr)}.scroll{overflow:visible}
 .by{display:block;text-align:center;margin-top:18px;font-size:13px;color:var(--mut)}tr{break-inside:avoid}
 .sig{display:flex;justify-content:space-between;margin-top:34px;font-weight:700;text-align:center}body.pf .box:not(.only),body.pf #guide>h2,body.pf #guide>.sub{display:none}@page{size:A4;margin:12mm}}
-</style></head><body>
+@media print{body{background:#fff!important}}@media(max-width:350px){body.hm .dua p{font-size:12.5px!important}body.hm .dua b{font-size:12px}body.hm .dua img{width:44px}body.hm .center .b{min-height:32px;padding:0 14px}body.hm .door{padding:4px 14px!important}body.hm .lead,body.hm .term{font-size:14px!important}body.hm .cover img{height:36px;min-height:0}}</style></head><body>
 <header class="id"><div class="w"><p>وزارة التعليم<br>الإدارة العامة للتعليم بمنطقة عسير<br>ابتدائية الغزالة وتحفيظ القرآن بتثليث</p><img src="assets/moe.jpg" alt="شعار وزارة التعليم"></div></header>
 <div id="app">
 <section id="home">
-<div class="cover"><div class="w"><img src="assets/madrasati.png" alt="منصة مدرستي" width="900" height="445"><h1>مبادرة متابعة سير الاختبارات عن بعد</h1><p class="term">الفصل الدراسي الأول للعام 1448هـ</p><p class="lead">مديرة المدرسة: <b>أمل ذيب الأكلبي</b></p></div></div>
-<div class="w"><div class="dua"><img src="assets/yamal-alezz.png" alt="يا مال العز" width="80" height="80"><p><b>دعاء لجنودنا البواسل</b>اللهم احفظ جنودنا، وثبّت أقدامهم، وانصرهم بنصرك، وردّهم إلى أهلهم سالمين غانمين.</p></div><div class="doors"><a class="door" href="#g/obs"><strong>ابتدائية الغزالة</strong><span>دخول القسم</span></a><a class="door h" href="#h/obs"><strong>ابتدائية تحفيظ القرآن الكريم</strong><span>دخول القسم</span></a></div><p class="center"><a class="b" href="#guide">دليل الاختبارات والنماذج</a></p></div>
+<div class="cover"><div class="w"><img src="assets/madrasati.png" alt="منصة مدرستي" width="900" height="445"><h1>مبادرة متابعة سير الاختبارات عن بعد</h1><p class="sch">ابتدائية الغزالة وتحفيظ القرآن بتثليث</p><p class="term">الفصل الدراسي الأول للعام 1448هـ</p><p class="lead when">الاختبارات من الخميس 22 إلى الثلاثاء 27 رجب</p><p class="lead">مديرة المدرسة: <b>أمل ذيب الأكلبي</b></p></div></div>
+<div class="w"><div class="dua"><img src="assets/yamal-alezz.png" alt="يا مال العز" width="320" height="324"><p><b>يا مال العز نردّدها.. وجنودنا تجسّدها</b>اللهم احفظ جنودنا، وثبّت أقدامهم، وانصرهم بنصرك، وردّهم إلى أهلهم سالمين غانمين.</p></div><div class="doors"><a class="door" href="#g/obs"><strong>ابتدائية الغزالة</strong><span>دخول القسم</span></a><a class="door h" href="#h/obs"><strong>ابتدائية تحفيظ القرآن الكريم</strong><span>دخول القسم</span></a></div><p class="center"><a class="b" href="#guide">دليل الاختبارات والنماذج</a></p></div>
 </section>
 <section id="school" hidden><div class="top" id="top"><div class="w"><div class="r1"><strong id="sname"></strong><a class="home" href="#">الرئيسية</a></div><p class="now" id="now"></p>
 <nav id="nav"></nav></div></div><main class="w" id="view"></main></section>
@@ -102,7 +109,7 @@ body.hm footer{padding:1.1vh 16px;font-size:16px}
 <div class="box"><h3>رسالة أولياء الأمور</h3><textarea id="t2" aria-label="رسالة أولياء الأمور" style="min-height:330px">السلام عليكم ورحمة الله وبركاته
 ولي أمر الطالبة الكريم
 
-نفيدكم بأن الاختبارات النهائية ستكون عن بعد عبر منصة مدرستي، ابتداءً من يوم (........).
+نفيدكم بأن الاختبارات النهائية ستكون عن بعد عبر منصة مدرستي، من يوم الخميس 22 رجب 1448هـ إلى يوم الثلاثاء 27 رجب 1448هـ.
 نأمل دخول الطالبة اجتماع فصلها في تيمز الساعة 7:00 صباحًا لتسجيل حضورها. يفتح الاختبار الساعة 7:30، ويغلق الساعة 10:00 ولا يمكن الدخول إليه بعد ذلك.
 
 نرجو التأكد من عمل حساب الطالبة قبل يوم الاختبار، وشحن الجهاز، وتوفير مكان هادئ، ومساعدة طالبات الصفوف الأولية في الدخول فقط، والتأكد من الضغط على زر التسليم.
