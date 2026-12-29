@@ -248,5 +248,8 @@ const m=d.getUTCHours()*60+d.getUTCMinutes();let i=-1;PLAN.forEach((x,j)=>{const
 $('plan').innerHTML=PLAN.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('');$('sched').innerHTML=EX.map(d=>`<tr><td>${wk(d)}<br>${fd(d,{day:'numeric',month:'long'})}</td>${SCHED[d].map(x=>`<td>${x?x.replace('*','<br><small class="k">مركزية</small>'):'-'}</td>`).join('')}</tr>`).join('');$('f2').innerHTML=Object.values(SC).flatMap((s,i)=>s.c.map(([t])=>`<option>${t} ${i?'تحفيظ':'الغزالة'}</option>`)).join('');
 addEventListener('hashchange',route);addEventListener('online',()=>{load();if(!names)loadNames()});document.addEventListener('visibilitychange',()=>document.hidden||load());
 {const[a]=location.hash.slice(1).split('/');if(SC[a])sc=a;else if(+S.cls>10)sc='h'}
+/* تحديث تلقائي عند نشر نسخة جديدة، ولا يقاطع توقيعًا أو تقريرًا مفتوحًا */
+const VER='a88aafdc';async function fresh(){if(document.hidden||doc||sending||queue.length||pad?.len||!$('gate').hidden||!$('guide').hidden)return;try{const v=(await(await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^\w{6,12}$/.test(v)&&v!==VER&&location.search!=='?v='+v)location.replace(location.pathname+'?v='+v+location.hash)}catch{}}
+setInterval(fresh,60000);document.addEventListener('visibilitychange',fresh);setTimeout(fresh,1500);
 route();tick();load();loadNames();setInterval(tick,1000);setInterval(()=>document.hidden||load(),8000);
 }</script></body></html>
