@@ -139,7 +139,7 @@ nav a{min-width:0}.top.ad{background:var(--n)}.top.ad nav{grid-template-columns:
 const URL_='https://pilerwxdaelbiradkiev.supabase.co/rest/v1/',KEY='sb_publishable_NumZEnXf7yPt2QGjhgK3Jw_VC02f5Ff';
 const O=['الأول','الثاني','الثالث','الرابع','الخامس','السادس'];
 const SC={g:{n:'ابتدائية الغزالة',c:[['الأول',1],...O.slice(1,5).flatMap((x,i)=>[[x+' (أ)',2+i*2],[x+' (ب)',3+i*2]]),['السادس',10]],
-t:['البندري محمد','أمل الزهراني','حميدة الحارثي','خلود أحمد الغامدي','دلال عبدالله','دلال محمد','ريم علي','سارة عايض','ظبية ناصر','عائشة العمري','عفراء ناصر','عواطف شارع','فاطمة عبدالله','فرجه عمر','قمراء مشوط','نورة حسن','نورة فهيد','نورة هادي','هدى الشهراني','هياء المعاوي']},
+t:['البندري محمد','أمل الزهراني','بشاير السبيعي','حميدة الحارثي','خلود أحمد الغامدي','دلال عبدالله','دلال محمد','ريم علي','سارة عايض','ظبية ناصر','عائشة العمري','عفراء ناصر','عواطف شارع','فاطمة عبدالله','فرجه عمر','قمراء مشوط','نورة حسن','نورة فهيد','نورة هادي','هدى الشهراني','هياء المعاوي']},
 h:{n:'ابتدائية تحفيظ القرآن الكريم',c:O.map((x,i)=>[x,11+i]),t:['البندري محمد','بشاير السبيعي','حميدة الحارثي','خلود الأكلبي','سارة عبدالعزيز','سارة عسل','شيخة محسن','صيتة علي','عترة هادي','قمراء مشوط','موضي سالم','نحا المسردي','هدى الشهراني']}};
 const M='الرياضيات',L='لغتي',E_='العلوم',N='اللغة الإنجليزية',SUBJ=[M,L,E_,N];
 /* جدول الاختبارات: لكل يوم مواد الصفوف من الأول إلى السادس، والنجمة للمركزية */
@@ -319,7 +319,7 @@ $('plan').innerHTML=PLAN.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`
 addEventListener('hashchange',route);addEventListener('online',()=>{load();if(!names)loadNames()});document.addEventListener('visibilitychange',()=>document.hidden||load());
 {const[a]=location.hash.slice(1).split('/');if(SC[a])sc=a;else if(+S.cls>10)sc='h'}
 /* تحديث تلقائي عند نشر نسخة جديدة، ولا يقاطع توقيعًا أو تقريرًا مفتوحًا */
-const VER='5c7f4fe0';async function fresh(){if(document.hidden||doc||sending||queue.length||pad?.len||!$('gate').hidden||!$('guide').hidden)return;try{const v=(await(await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^\w{6,12}$/.test(v)&&v!==VER&&location.search!=='?v='+v)location.replace(location.pathname+'?v='+v+location.hash)}catch{}}
+const VER='d9528f2d';async function fresh(){if(document.hidden||doc||sending||queue.length||pad?.len||!$('gate').hidden||!$('guide').hidden)return;try{const v=(await(await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^\w{6,12}$/.test(v)&&v!==VER&&location.search!=='?v='+v)location.replace(location.pathname+'?v='+v+location.hash)}catch{}}
 setInterval(fresh,60000);document.addEventListener('visibilitychange',fresh);setTimeout(fresh,1500);
 route();tick();load();loadNames();setInterval(tick,1000);setInterval(()=>document.hidden||tab==='call'||load(),8000);setInterval(()=>document.hidden||tab!=='call'||load(),4000);
 }</script></body></html>
